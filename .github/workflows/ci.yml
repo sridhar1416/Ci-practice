@@ -1,0 +1,9 @@
+name: My first workflow
+on: push 
+jobs:
+  hello:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@^4
+      - run: python app.py
+    
